@@ -16,10 +16,10 @@ in the SIEM, and write up what the telemetry did and didn't show.
 
 ## Contents
 
-- [`techniques/`](techniques/) — one writeup per MITRE ATT&CK technique tested:
+- [`Techniques/`](Techniques/) — one writeup per MITRE ATT&CK technique tested:
   what was executed, what appeared in the logs, what alerted, and what a
   detection for it would need to match on.
-- `setup/` — build notes and the problems hit along the way. _(coming)_
+- [`Setup/`](Setup/) — build notes and the problems hit along the way.
 
 ## Approach
 
